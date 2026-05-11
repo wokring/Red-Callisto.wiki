@@ -8,6 +8,7 @@ Several milestones of progress have been developed to ensure the success and pro
 
 # **4). Audio can be played at base 2. This will be achieved by**
 
-5). Audio can be modified using RSSI and accelerometer data. The RSSI will affect the play back speed, with the closer base 2 and base 3 are then the faster the audio will playback and subsequently the further away the two are the slower the audio will play back. **# The accelerometer data on the other hand will affect the frequency by **
+5). Audio can be modified using RSSI and accelerometer data. The RSSI will affect the play back speed, with the closer base 2 and base 3 are then the faster the audio will playback and subsequently the further away the two are the slower the audio will play back. 
+**# The accelerometer data on the other hand will affect the frequency by**
 
 6). The GUI can show the current playback speed and frequency (pitch) based on the RSSI and accelerometer data. This will be achieved by having an icon for the frequency and playback speed update (visually) based on what the current frequency and playback speed for audio generation is
