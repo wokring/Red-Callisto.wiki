@@ -20,4 +20,4 @@ e.g rssi->distance -> (0.707m, 0.76m, 0.96m, 2.07m, 2.23m). If signals are comin
 Can now see that he was initially stationary, then picked up speed for first 3 seconds then slowed down.
 
 ### Wisdom
-Will use these RSSI and accelerometer values to change the playback speed and frequency (respectively) of the song being played. 
+Will use these RSSI and accelerometer values to change the playback speed and frequency (respectively) of the song being played, making it user interactive
