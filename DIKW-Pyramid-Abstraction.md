@@ -3,6 +3,7 @@ Source: https://www.jeffwinterinsights.com/insights/dikw-pyramid
 
 ### Data
 Raw RSSI's: -50dB, -52dB, -58dB, -78dB, -80dB
+
 Raw accelerometer data: (0, 0, 9.8), (0, 9.8, 0), (0, 0, -9.8), (0, -9.8, 0), (0, 0, 9.8)
 
 
