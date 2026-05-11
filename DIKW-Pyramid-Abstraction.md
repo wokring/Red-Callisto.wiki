@@ -1,7 +1,7 @@
 <img width="2083" height="1186" alt="image" src="https://github.com/user-attachments/assets/318d0440-e13e-478c-b816-6d72b1eaee0b" />
 Source: https://www.jeffwinterinsights.com/insights/dikw-pyramid
 
-**# Data: **
+# ** Data: **
 
 Context: Raw RSSI and accelerometer data
 
