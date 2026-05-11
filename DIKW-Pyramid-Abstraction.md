@@ -19,7 +19,5 @@ We can use RSSI values to determine distance, as we have a formula for it. Thus,
 e.g rssi->distance -> (0.707m, 0.76m, 0.96m, 2.07m, 2.23m). If signals are coming in at 1 signal per second -> (0m/s, 0.053m/s, 0.2m/s, 1.11m/s, 0.16m/s)
 Can now see that he was initially stationary, then picked up speed for first 3 seconds then slowed down.
 
-Can combine the two to determine both mobile's speed and hand position
-
 ### Wisdom
 Will use these RSSI and accelerometer values to change the playback speed and frequency (respectively) of the song being played. 
