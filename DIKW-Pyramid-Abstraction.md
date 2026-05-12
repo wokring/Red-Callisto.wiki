@@ -6,7 +6,7 @@ Raw RSSI's: -50dB, -52dB, -58dB, -78dB, -80dB
 
 Raw accelerometer data: (0, 0, 9.8), (0, 9.8, 0), (0, 0, -9.8), (0, -9.8, 0), (0, 0, 9.8)
 
-<img width="1824" height="638" alt="image" src="https://github.com/user-attachments/assets/7c7ce818-9762-4fac-9807-af6d7d05719e" />
+<img width="1835" height="674" alt="image" src="https://github.com/user-attachments/assets/d0efb318-81cf-4784-b03d-8aca487e5684" />
 
 ### Context
 A lower (closer to 0) RSSI value will indicate that the signal is stronger (i.e the two devices are closer) whereas a higher (further from 0, on the -ve side) will indicate that the devices are further away. Thus, it can be seen that the two devices are getting further away as the RSSI values are getting further from 0. 
